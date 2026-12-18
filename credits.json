@@ -1,0 +1,81 @@
+{
+  "links": [
+    {
+      "title": "Updates",
+      "summary": "t.me/OneUI_Marble",
+      "url": "https://t.me/OneUI_Marble",
+      "icon": "telegram"
+    },
+    {
+      "title": "Telegram",
+      "summary": "t.me/InuluteProjects",
+      "url": "https://t.me/InuluteProjects",
+      "icon": "telegram"
+    },
+    {
+      "title": "GitHub",
+      "summary": "github.com/inulute",
+      "url": "https://github.com/inulute",
+      "icon": "github"
+    },
+    {
+      "title": "Support my work",
+      "summary": "support.inulute.com",
+      "url": "https://support.inulute.com/",
+      "icon": "support"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Samsung",
+      "role": "One UI 9, from the Galaxy S23 (SM-S911B) firmware; Samsung Clock (Galaxy Store build)"
+    },
+    {
+      "name": "Evolution X",
+      "role": "Vendor, firmware, and Qualcomm's IMS package for marble (VoLTE/video-call integration and fixes by inulute)",
+      "url": "https://evolution-x.org"
+    },
+    {
+      "name": "LineageOS",
+      "role": "marble device tree: touch and sensors",
+      "url": "https://lineageos.org"
+    },
+    {
+      "name": "Hafidz",
+      "role": "[Re]Shinomiya kernel (Linux 5.10)"
+    },
+    {
+      "name": "KernelSU-Next",
+      "role": "Root, built into the kernel",
+      "url": "https://github.com/KernelSU-Next/KernelSU-Next"
+    },
+    {
+      "name": "simonpunk",
+      "role": "SUSFS, built into the kernel",
+      "url": "https://gitlab.com/simonpunk/susfs4ksu"
+    },
+    {
+      "name": "LazyBones",
+      "role": "Leica camera for marble (MiuiCamera 6.7 r44), on Telegram. Modified for this port by inulute: multi-frame noise reduction, brighter night mode, panorama fix, slow-motion for Google Photos and Samsung Gallery, Samsung Gallery as viewer, One UI icon and lock screen shortcut"
+    },
+    {
+      "name": "Adithya R (adithya2306) & Abhay Singh Gill (HELLBOY017)",
+      "role": "Paranoid Android hardware_dolby (DolbyManager): OneUIMarbleDolby follows their session-0 DAP AudioEffect approach",
+      "url": "https://github.com/Evolution-X-Devices/hardware_dolby"
+    },
+    {
+      "name": "ntfs-3g",
+      "role": "NTFS support for USB drives (GPL-2.0, by Tuxera)",
+      "url": "https://github.com/tuxera/ntfs-3g"
+    }
+  ],
+  "testers": [
+    "awwter",
+    "Mistergamm",
+    "Riski Powerr",
+    "abyyyszik",
+    "Technocratkulam",
+    "taidum",
+    "Azalitha"
+  ]
+}

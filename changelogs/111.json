@@ -1,0 +1,21 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-18",
+  "highlights": [
+    "Fixed NFC initialization and toggle on NFC-equipped devices (Global, Indonesia, EEA, CN)",
+    "Removed unused Fast wireless charging and Wireless power sharing toggles and Quick Settings tile"
+  ],
+  "sections": [
+    {
+      "title": "Fixes and cleanup",
+      "items": [
+        "NFC: enabled JDM product path in SecNfc so NFC initializes and turns on properly on Global, Indonesia, EEA, and CN marble devices using Qualcomm/NXP nfc_i2c (verified on Indonesia marble).",
+        "Wireless charging: removed wireless charging floating features, wireless charger authentication permission, Device Care toggles, and Wireless power sharing Quick Settings tile."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Pay and features requiring genuine Samsung hardware do not work."
+  ],
+  "notes": ""
+}

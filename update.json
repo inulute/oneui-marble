@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "builds": [
+    {
+      "versionCode": 112,
+      "version": "1.1.2",
+      "channel": "stable",
+      "date": "2026-12-18",
+      "securityPatch": "2026-11-05",
+      "file": "OneUI9_marble_v1.1.2_20261218_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-18/OneUI9_marble_v1.1.2_20261218_inulute.zip",
+      "size": 9391642083,
+      "sha256": "424ff7e409061a83f5499f1940102b6dd953af2e60dbf9be1c9e59d68d811e18",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "Resumable Software update downloads with Pause/Resume and automatic connection-drop recovery",
+        "Incremental delta OTA updater support with an option to download the full package instead",
+        "Fixed automatic Restart to recovery from Software update (RECOVERY permission)"
+      ],
+      "changelog": "changelogs/112.json",
+      "deltas": [
+        {
+          "fromVersionCode": 111,
+          "file": "OneUI9_marble_ota_v1.1.1_to_v1.1.2_20261218_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-18/OneUI9_marble_ota_v1.1.1_to_v1.1.2_20261218_inulute.zip",
+          "size": 1756635,
+          "sha256": "5dd129a72d97eaf029a14772e58b6b5d3c704a23f48472804329a509a7977488"
+        },
+        {
+          "fromVersionCode": 110,
+          "file": "OneUI9_marble_ota_v1.1.0_to_v1.1.2_20261218_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-18/OneUI9_marble_ota_v1.1.0_to_v1.1.2_20261218_inulute.zip",
+          "size": 2551257,
+          "sha256": "b018cf50b9afa128ced9e05243f11920c0258074849f0800b87c4407edc53d97"
+        }
+      ]
+    },
+    {
+      "versionCode": 111,
+      "version": "1.1.1",
+      "channel": "stable",
+      "date": "2026-12-18",
+      "securityPatch": "2026-11-05",
+      "file": "OneUI9_marble_v1.1.1_20261218_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-18/OneUI9_marble_v1.1.1_20261218_inulute.zip",
+      "size": 9391625696,
+      "sha256": "c4ff8bbfde599d73fb3316f87cd8e9474397f9be767112e0bad03df640c70da8",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "Fixed NFC initialization and toggle on NFC-equipped devices (Global, Indonesia, EEA, CN)",
+        "Removed unused Fast wireless charging and Wireless power sharing toggles and Quick Settings tile"
+      ],
+      "changelog": "changelogs/111.json",
+      "deltas": [
+        {
+          "fromVersionCode": 110,
+          "file": "OneUI9_marble_ota_v1.1.0_to_v1.1.1_20261218_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-18/OneUI9_marble_ota_v1.1.0_to_v1.1.1_20261218_inulute.zip",
+          "size": 2465235,
+          "sha256": "d9b9fa9f8eb3808bc12a1e97268c6fdfb808623306c7c219a51c0629af2df5e0",
+          "fromKernel": "5.10.276-[Re]Shinomiya",
+          "fromKernelBuild": "#1 SMP PREEMPT Wed Dec 9 10:33:19 WIB 2026",
+          "patchesBoot": false
+        }
+      ]
+    },
+    {
+      "versionCode": 110,
+      "version": "1.1.0",
+      "channel": "stable",
+      "date": "2026-12-17",
+      "securityPatch": "2026-11-05",
+      "file": "OneUI9_marble_v1.1.0_20261217_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-17/OneUI9_marble_v1.1.0_20261217_inulute.zip",
+      "size": 9391662559,
+      "sha256": "93a4a0bb45c9353e1b7d5f66abce202adf2b5efecb282bfbdb1645e899f58916",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "Dual-SIM VoLTE, ViLTE carrier video calls, Jio SMS over VoLTE, and SIM slot APN fixes",
+        "Software update in Settings, Samsung Clock default, Double tap to wake on AOD, Wireless DeX tile",
+        "LazyBones' MiuiCamera 6.7 r44 with sharper burst merging, 4K60 playback, and aspect-ratio crash fixes for One UI",
+        "Side fingerprint enrollment fixed, Now Bar AOD position fixed, dual-slot boot/vbmeta/firmware install",
+        "Louder speaker, fixed media volume steps, Galaxy Buds AAC fix"
+      ],
+      "changelog": "changelogs/110.json"
+    },
+    {
+      "versionCode": 100,
+      "version": "1.0",
+      "channel": "stable",
+      "date": "2026-12-15",
+      "securityPatch": "2026-11-05",
+      "file": "OneUI9_marble_v1.0_20261215_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-15/OneUI9_marble_v1.0_20261215_inulute.zip",
+      "size": 8985258502,
+      "sha256": "96847176b521a00fa6f3f69181e3164134d28feb4e8875225465569f267ee2a4",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "Initial release of One UI 9 (Android 17) ported from Galaxy S23 for POCO F5 / Redmi Note 12 Turbo (marble)"
+      ],
+      "changelog": "changelogs/100.json"
+    }
+  ]
+}

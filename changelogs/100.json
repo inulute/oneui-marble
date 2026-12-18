@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "date": "2026-12-15",
+  "highlights": [
+    "Initial release of One UI 9 (Android 17) ported from Galaxy S23 for POCO F5 / Redmi Note 12 Turbo (marble)"
+  ],
+  "sections": [
+    {
+      "title": "Initial build",
+      "items": [
+        "Initial release of One UI 9 based on Galaxy S23 (S911BXXSAGZK4) for POCO F5 / Redmi Note 12 Turbo (marble)"
+      ]
+    }
+  ],
+  "knownIssues": [],
+  "notes": ""
+}

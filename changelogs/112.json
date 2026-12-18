@@ -1,0 +1,23 @@
+{
+  "version": "1.1.2",
+  "date": "2026-12-18",
+  "highlights": [
+    "Resumable Software update downloads with Pause/Resume and automatic connection-drop recovery",
+    "Incremental delta OTA updater support with an option to download the full package instead",
+    "Fixed automatic Restart to recovery from Software update (RECOVERY permission)"
+  ],
+  "sections": [
+    {
+      "title": "Software update",
+      "items": [
+        "Resumable foreground downloader: Pause/Resume controls in both the updater and notification, automatic retry/pause on network drops without losing downloaded progress, and SHA-256 verification before install.",
+        "Incremental OTA support: downloads small delta patches for unchanged setups while keeping an inline 'Download full package instead' option.",
+        "Restart to recovery: granted android.permission.RECOVERY to OneUIMarbleAbout so tapping Restart to recovery reboots straight into OrangeFox."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Pay and features requiring genuine Samsung hardware do not work."
+  ],
+  "notes": ""
+}

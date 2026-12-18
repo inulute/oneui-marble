@@ -1,0 +1,66 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-17",
+  "highlights": [
+    "Dual-SIM VoLTE, ViLTE carrier video calls, Jio SMS over VoLTE, and SIM slot APN fixes",
+    "Software update in Settings, Samsung Clock default, Double tap to wake on AOD, Wireless DeX tile",
+    "LazyBones' MiuiCamera 6.7 r44 with sharper burst merging, 4K60 playback, and aspect-ratio crash fixes",
+    "Side fingerprint enrollment fixed, Now Bar AOD position fixed, dual-slot boot/vbmeta/firmware install",
+    "Louder speaker, fixed media volume steps, Galaxy Buds AAC fix."
+  ],
+  "sections": [
+    {
+      "title": "New",
+      "items": [
+        "Software update in Settings: Settings → Software update now checks for new builds of this ROM and shows them on a One UI-style screen with \"What's new\" and the full changelog.",
+        "Samsung Clock is preinstalled and set as the default.",
+        "Double tap to wake works, including on the Always On Display.",
+        "Side fingerprint UI: fingerprint enrolment is fixed (no longer times out), setup and lock screen point to the power key instead of an in-display sensor, the enrol circle no longer clips or triggers on touch, and the progress percentage is correct.",
+        "DeX quick panel tile opens Wireless DeX (wired DeX isn't possible; the phone has no video output over USB-C).",
+        "Find Hub shows the phone as a Galaxy S23 with its picture.",
+        "5G in Network mode: \"5G preferred\" is now listed, and the VoNR switch is shown."
+      ]
+    },
+    {
+      "title": "Calls, mobile data, and messages",
+      "items": [
+        "VoLTE now works on both SIMs, so outgoing calls work on Jio and other 4G-only networks.",
+        "Carrier video calls (ViLTE) work, with front and back camera switching and a correct preview.",
+        "Jio SMS sending now works over VoLTE.",
+        "Mobile data works again after moving a SIM between slots (APN fix).",
+        "SIM manager no longer says \"No SIM card\" with a working SIM; Mobile networks and APN settings are back.",
+        "Default SIM names follow the carrier, and each SIM gets its own colour and icon when the SIMs are from different carriers."
+      ]
+    },
+    {
+      "title": "Camera",
+      "items": [
+        "New camera: LazyBones' MiuiCamera 6.7 r44.",
+        "Sharper photos with less noise: normal shots merge their burst frames again.",
+        "Fixed crashes on 1:1, 16:9, and 20:9 photos.",
+        "Fixed the camera service crash on first open after boot.",
+        "Panorama no longer crashes, Night mode is brighter, and 4K60 videos play back properly.",
+        "The camera has the One UI icon and a proper lock screen shortcut; the broken \"null\" entry in the lock screen shortcut list is gone."
+      ]
+    },
+    {
+      "title": "Audio",
+      "items": [
+        "Louder speaker.",
+        "Media volume steps on the speaker fixed (50% no longer sounds like 15–20%).",
+        "Galaxy Buds: sound works (Samsung codec turned off; Buds use AAC).",
+        "Lower Bluetooth audio delay (games like BGMI respond faster)."
+      ]
+    },
+    {
+      "title": "Performance, display, and install",
+      "items": [
+        "Core apps ship precompiled.",
+        "Now Bar no longer sits high on the AOD and lock screen.",
+        "Boot images, vbmeta, and firmware are now written to both slots so switching slots cannot boot another ROM's kernel."
+      ]
+    }
+  ],
+  "knownIssues": [],
+  "notes": ""
+}
