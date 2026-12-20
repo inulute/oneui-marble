@@ -2,35 +2,6 @@
   "schema": 1,
   "builds": [
     {
-      "versionCode": 120,
-      "version": "1.2.0",
-      "channel": "stable",
-      "date": "2026-12-20",
-      "securityPatch": "2026-11-05",
-      "file": "OneUI9_marble_v1.2.0_20261220_inulute.zip",
-      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-20/OneUI9_marble_v1.2.0_20261220_inulute.zip",
-      "size": 9243740542,
-      "sha256": "e5af5fb4760291ac0cedd21dbe6bde4976130dc49b049d00e8b0995c1638c1ae",
-      "wipeIfOlderThan": 0,
-      "highlights": [
-        "Camera QR button opens the preinstalled Xiaomi Scanner",
-        "Wi-Fi 6E enabled: 6 GHz Wi-Fi and hotspot in India, Indonesia, the EU, UK, Switzerland and Turkiye",
-        "Secure Folder works without Knox",
-        "Battery protection with a silent charge limit, and a Battery information page",
-        "Recovery and Bootloader in the power menu"
-      ],
-      "changelog": "changelogs/120.json",
-      "deltas": [
-        {
-          "fromVersionCode": 112,
-          "file": "OneUI9_marble_ota_v1.1.2_to_v1.2.0_20261220_inulute.zip",
-          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-20/OneUI9_marble_ota_v1.1.2_to_v1.2.0_20261220_inulute.zip",
-          "size": 311575331,
-          "sha256": "5e15b1190ede03461622103d8d7cbc993dea9e7482e42a40996c3d93e18f23a6"
-        }
-      ]
-    },
-    {
       "versionCode": 112,
       "version": "1.1.2",
       "channel": "stable",
