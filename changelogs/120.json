@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "highlights": [
     "Camera QR button opens the preinstalled Xiaomi Scanner",
-    "6 GHz Wi-Fi and hotspot in India, Indonesia, the EU, UK, Switzerland and Turkiye",
+    "Wi-Fi 6E enabled: 6 GHz Wi-Fi and hotspot in India, Indonesia, the EU, UK, Switzerland and Turkiye",
     "Secure Folder works without Knox",
     "Battery protection with a silent charge limit, and a Battery information page",
     "Recovery and Bootloader in the power menu"
@@ -14,7 +14,7 @@
       "items": [
         "Camera QR button opens the preinstalled Xiaomi Scanner (before, it did nothing).",
         "Power menu: Recovery and Bootloader next to Restart.",
-        "6 GHz Wi-Fi and 6 GHz hotspot (lower band, 5925-6425 MHz, indoor low-power rules). Asia: India, Indonesia. European Union: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. Other: United Kingdom, Switzerland, Turkiye. Already enabled in Xiaomi's own table (unchanged): United States, Saudi Arabia, Costa Rica, United Arab Emirates.",
+        "Wi-Fi 6E enabled: 6 GHz Wi-Fi and 6 GHz hotspot (lower band, 5925-6425 MHz, indoor low-power rules). Asia: India, Indonesia. European Union: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. Other: United Kingdom, Switzerland, Turkiye. Already enabled in Xiaomi's own table (unchanged): United States, Saudi Arabia, Costa Rica, United Arab Emirates.",
         "Turning on a 6 GHz hotspot shows a warning: with Wi-Fi sharing on, the hotspot can silently drop to 5 GHz. 6 GHz was tested on a real network in India only.",
         "Battery protection: Maximum, Basic and sleep-time modes, plus a Battery information page (health, cycle count).",
         "OneSpace inside Settings, with the spoofing options behind it.",
