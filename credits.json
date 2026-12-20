@@ -55,6 +55,16 @@
       "url": "https://gitlab.com/simonpunk/susfs4ksu"
     },
     {
+      "name": "JingMatrix",
+      "role": "NeoZygisk (Zygisk for KernelSU-Next), preinstalled as a module",
+      "url": "https://github.com/JingMatrix/NeoZygisk"
+    },
+    {
+      "name": "Evokerr",
+      "role": "AlwaysStrong (Play Integrity module), preinstalled as a module",
+      "url": "https://gitlab.com/Evokerr/AlwaysStrong"
+    },
+    {
       "name": "LazyBones",
       "role": "Leica camera for marble (MiuiCamera 6.7 r44), on Telegram. Modified for this port by inulute: multi-frame noise reduction, brighter night mode, panorama fix, slow-motion for Google Photos and Samsung Gallery, Samsung Gallery as viewer, One UI icon and lock screen shortcut"
     },
