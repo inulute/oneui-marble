@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-20",
+  "highlights": [
+    "Camera QR button opens the preinstalled Xiaomi Scanner",
+    "6 GHz Wi-Fi and hotspot in India, Indonesia, the EU, UK, Switzerland and Turkiye",
+    "Secure Folder works without Knox",
+    "Battery protection with a silent charge limit, and a Battery information page",
+    "Recovery and Bootloader in the power menu"
+  ],
+  "sections": [
+    {
+      "title": "New",
+      "items": [
+        "Camera QR button opens the preinstalled Xiaomi Scanner (before, it did nothing).",
+        "Power menu: Recovery and Bootloader next to Restart.",
+        "6 GHz Wi-Fi and 6 GHz hotspot (lower band, 5925-6425 MHz, indoor low-power rules). Asia: India, Indonesia. European Union: Austria, Belgium, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden. Other: United Kingdom, Switzerland, Turkiye. Already enabled in Xiaomi's own table (unchanged): United States, Saudi Arabia, Costa Rica, United Arab Emirates.",
+        "Turning on a 6 GHz hotspot shows a warning: with Wi-Fi sharing on, the hotspot can silently drop to 5 GHz. 6 GHz was tested on a real network in India only.",
+        "Battery protection: Maximum, Basic and sleep-time modes, plus a Battery information page (health, cycle count).",
+        "OneSpace inside Settings, with the spoofing options behind it.",
+        "NeoZygisk and AlwaysStrong preinstalled as KernelSU modules on first boot (a similar module you already have is kept).",
+        "Secure Folder works without Knox.",
+        "Game Booster shows and classifies your games.",
+        "Display colour: Vivid and Natural, white balance."
+      ]
+    },
+    {
+      "title": "Fixes",
+      "items": [
+        "Bluetooth delay: AAC and LDAC use the hardware encoder, so audio stays in sync.",
+        "Eye comfort: the colour temperature slider now warms the screen, in even steps. Time-of-day mode uses the same path.",
+        "VoLTE conference calls: Merge no longer freezes the call screen, and all participants show.",
+        "Charge limit: no charging sound or vibration when it resumes at 78%. The phone shows \"not charging\" while it holds; a fresh plug-in still plays the normal sound.",
+        "Hotspot defaults to 5 GHz.",
+        "VoWiFi and IMS fixes, and a network speed toggle in Settings."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+  ],
+  "notes": "If you disabled forced encryption (DFE): the OTA update from 1.1.2 is safe."
+}
