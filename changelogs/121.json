@@ -1,0 +1,24 @@
+{
+  "version": "1.2.1",
+  "date": "2026-12-21",
+  "highlights": [
+    "USB charging prompt and \"USB debugging connected\" notification",
+    "KernelSU-Next manager preinstalled",
+    "Game Booster shows real FPS, CPU, GPU and RAM",
+    "Auto Hotspot and continuity off by default"
+  ],
+  "sections": [
+    {
+      "title": "New",
+      "items": [
+        "USB: when you plug in a cable, the notification \"USB for charging phone. Tap for other USB options\" now appears, so you can pick File transfer or another mode. With USB debugging on, a separate \"USB debugging connected\" notification shows.",
+        "KernelSU-Next manager is preinstalled.",
+        "Auto Hotspot and continuity are off by default. Nearby scanning stays on, so Quick Share keeps working. If you turn them on, they stay on.",
+        "Game Booster shows real FPS, CPU, GPU and RAM (they all read 0 before)."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+  ]
+}

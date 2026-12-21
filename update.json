@@ -2,6 +2,41 @@
   "schema": 1,
   "builds": [
     {
+      "versionCode": 121,
+      "version": "1.2.1",
+      "channel": "stable",
+      "date": "2026-12-21",
+      "securityPatch": "2026-11-05",
+      "file": "OneUI9_marble_v1.2.1_20261221_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-21/OneUI9_marble_v1.2.1_20261221_inulute.zip",
+      "size": 9266948485,
+      "sha256": "4f7a0264e6e2a56bacd2ad62c3aa34689e9e1a12cfc1153939f466d7a0268b15",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "USB charging prompt and \"USB debugging connected\" notification",
+        "KernelSU-Next manager preinstalled",
+        "Game Booster shows real FPS, CPU, GPU and RAM",
+        "Auto Hotspot and continuity off by default"
+      ],
+      "changelog": "changelogs/121.json",
+      "deltas": [
+        {
+          "fromVersionCode": 120,
+          "file": "OneUI9_marble_ota_v1.2.0_to_v1.2.1_20261221_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-21/OneUI9_marble_ota_v1.2.0_to_v1.2.1_20261221_inulute.zip",
+          "size": 29590271,
+          "sha256": "cd5034b3ec942c9fd372f7aded0ccb115854ae850f5b5004e1b8a94e01945f41"
+        },
+        {
+          "fromVersionCode": 112,
+          "file": "OneUI9_marble_ota_v1.1.2_to_v1.2.1_20261221_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-21/OneUI9_marble_ota_v1.1.2_to_v1.2.1_20261221_inulute.zip",
+          "size": 332763937,
+          "sha256": "8d3e5b4529c214126e17d5d822d97fe2a2d6fe8d2f3bf66d74805192b1d957d7"
+        }
+      ]
+    },
+    {
       "versionCode": 120,
       "version": "1.2.0",
       "channel": "stable",
