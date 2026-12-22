@@ -41,6 +41,11 @@
       "url": "https://lineageos.org"
     },
     {
+      "name": "scrcpy (Genymobile, Romain Vimont)",
+      "role": "Picture, sound and input of DeX on computer",
+      "url": "https://github.com/Genymobile/scrcpy"
+    },
+    {
       "name": "Hafidz",
       "role": "[Re]Shinomiya kernel (Linux 5.10)"
     },

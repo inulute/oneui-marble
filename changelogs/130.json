@@ -1,0 +1,59 @@
+{
+  "version": "1.3.0",
+  "date": "2026-12-23",
+  "highlights": [
+    "⚠ DFE users: flash DFE again after this update, before restarting",
+    "DeX on a computer over USB",
+    "Dolby controls apply live",
+    "Bypass charging tile, also while gaming",
+    "Fixes for SIM cards, Wi-Fi calls, Jio SMS and VoNR",
+    "New OneSpace privacy switches"
+  ],
+  "sections": [
+    {
+      "title": "⚠ Warning",
+      "items": [
+        "DFE users: flash DFE again right after this update, before restarting. The update turns encryption back on, and without DFE the phone may not start with your data. If the small update stops with \"flash full zip\", nothing was changed: use the full zip, then DFE."
+      ]
+    },
+    {
+      "title": "New",
+      "items": [
+        "DeX over USB: Settings, Connected devices, Samsung DeX, \"Connect by USB\", or the \"DeX on computer\" tile. Connect a cable and open the DeX app from the drive that appears. Confirmed on a Mac; the Windows and Linux apps are not tested yet.",
+        "DeX: the phone works as a touchpad, and the PC mouse and on-screen keyboard work in wireless DeX to Windows.",
+        "Bypass charging enabled: a tile and a switch in Battery settings, with the status on the lock screen.",
+        "Game Booster: \"Pause USB PD charging when gaming\" now works. While a game is open and the battery is above 20%, the phone runs from the charger and the battery is not charged.",
+        "OneSpace, Privacy: Hide USB debugging from apps, Hide screenshots from apps, and Mock location override. All are off by default."
+      ]
+    },
+    {
+      "title": "Improved",
+      "items": [
+        "Dolby on/off and equalizer changes apply while music is playing, and the Dolby Atmos row opens the Dolby app.",
+        "Disable FLAG_SECURE also covers video and camera areas inside apps. Hardware-protected video stays black.",
+        "White balance sliders have a clearly visible effect.",
+        "Removed the Evolution X tag from the kernel command line.",
+        "Renamed the internal spoofing properties, so apps no longer flag them by name."
+      ]
+    },
+    {
+      "title": "Fixed",
+      "items": [
+        "A SIM that was switched off could disappear, and Turn on did nothing.",
+        "No call audio on some Wi-Fi calls.",
+        "Samsung Messages could not send SMS on Jio.",
+        "The VoNR switch was missing or greyed out.",
+        "Apps that picked a virtual camera showed an error or no preview."
+      ]
+    },
+    {
+      "title": "Removed",
+      "items": [
+        "The Galaxy S23 identity for Google Play services. Google may show the phone under another name or picture."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+  ]
+}
