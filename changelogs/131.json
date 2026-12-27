@@ -1,0 +1,72 @@
+{
+  "version": "1.3.1",
+  "date": "2026-12-27",
+  "highlights": [
+    "⚠ DFE users: flash DFE again after this update, before restarting",
+    "16 MP selfies with a Beauty button, and no more green photos in chat apps",
+    "Sharper focus, better night photos and less grain",
+    "Call recording, car audio and Dolby on Bluetooth earbuds fixed",
+    "Changing the screen lock no longer locks you out",
+    "SELinux enforced for apps and most background services"
+  ],
+  "sections": [
+    {
+      "title": "⚠ Warning",
+      "items": [
+        "DFE users: flash DFE again right after this update, before restarting. The update turns encryption back on, and without DFE the phone may not start with your data. If the small update stops with \"flash full zip\", nothing was changed: use the full zip, then DFE."
+      ]
+    },
+    {
+      "title": "Camera",
+      "items": [
+        "Fixed: photos taken from inside other apps (for example chat apps or the browser) had a large green area on the right and bottom.",
+        "Fixed: selfies were always square (1:1). They now use the ratio you choose, such as 4:3.",
+        "Fixed: selfies were saved at 4 megapixels. They are now saved at 16 megapixels (larger files; the extra pixels add little real detail).",
+        "Fixed: selfies taken with HDR had about twice the noise of normal ones.",
+        "New: Beauty button for selfies in Photo mode, with sliders for skin, face, eyes and more. Beauty is off until you turn it on; before, a hidden 40% smoothing was always on.",
+        "Improved: selfies in indoor light have fewer black specks and less harsh edges.",
+        "Fixed: the preview stuttered for about 2 seconds after every photo.",
+        "Fixed: photos could be blurred because the camera focused on the wrong place. The shutter now waits for focus, and the camera checks the picture and focuses again if needed, with or without a tap.",
+        "Improved: night photos are brighter and have less noise.",
+        "Improved: less grain in low light photos from the main camera.",
+        "Improved: more natural colours in good light (Photo mode, main camera, Leica Vibrant, Original filter).",
+        "Changed: other apps now see only the main and front cameras, so switching to the front camera takes one tap instead of two. Ultra-wide and macro still work in the camera app."
+      ]
+    },
+    {
+      "title": "Sound and calls",
+      "items": [
+        "Fixed: call recording did not work in 1.3.0.",
+        "Fixed: no music in some cars and on some Bluetooth devices.",
+        "Fixed: Dolby had no effect on Bluetooth earbuds.",
+        "Fixed: the Dolby service could crash at startup.",
+        "Fixed: videos were recorded in mono through the quiet voice microphone path. They now use the stereo one.",
+        "Fixed: the other person could hear an echo in some call apps.",
+        "Fixed: a crash in the Wi-Fi calling service.",
+        "Improved: the middle of the media volume slider is louder on the phone speaker."
+      ]
+    },
+    {
+      "title": "Security and privacy",
+      "items": [
+        "Fixed: changing the screen lock (for example from PIN to pattern) could lock you out of the phone.",
+        "Improved: SELinux is now enforced for installed apps and most background services. Some core system parts and the camera are not restricted yet.",
+        "Improved: USB debugging no longer starts at boot when it is switched off.",
+        "New: root manager apps are hidden from other apps. They stay visible in the launcher, and can be updated and uninstalled."
+      ]
+    },
+    {
+      "title": "Stability and clean-up",
+      "items": [
+        "Fixed: a Samsung USB service that restarted every 5 seconds in the background.",
+        "Fixed: crashes of the face unlock, Wi-Fi calling and modem settings services when they start.",
+        "Fixed: missing SELinux labels on 22 system files.",
+        "Removed: unused Evolution X and Lineage parts from the vendor."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Rarely, the camera hangs when you open it. It recovers by itself after about 20 seconds; close the camera app and open it again.",
+    "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+  ]
+}
