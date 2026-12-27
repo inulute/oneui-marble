@@ -13,7 +13,7 @@
       "sha256": "e32f11808df4023ae0cce3828341a2969287104509f340eb91f933c096181c80",
       "wipeIfOlderThan": 0,
       "highlights": [
-        "⚠ DFE users: flash DFE again after this update, before restarting",
+        "⚠ DFE users: use the full package, not the OTA, then flash DFE again before restarting",
         "16 MP selfies with a Beauty button, and no more green photos in chat apps",
         "Sharper focus, better night photos and less grain",
         "Call recording, car audio and Dolby on Bluetooth earbuds fixed",

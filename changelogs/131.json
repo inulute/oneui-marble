@@ -2,7 +2,7 @@
   "version": "1.3.1",
   "date": "2026-12-27",
   "highlights": [
-    "⚠ DFE users: flash DFE again after this update, before restarting",
+    "⚠ DFE users: use the full package, not the OTA, then flash DFE again before restarting",
     "16 MP selfies with a Beauty button, and no more green photos in chat apps",
     "Sharper focus, better night photos and less grain",
     "Call recording, car audio and Dolby on Bluetooth earbuds fixed",
@@ -13,7 +13,7 @@
     {
       "title": "⚠ Warning",
       "items": [
-        "DFE users: flash DFE again right after this update, before restarting. The update turns encryption back on, and without DFE the phone may not start with your data. If the small update stops with \"flash full zip\", nothing was changed: use the full zip, then DFE."
+        "DFE users: use the full package, not the OTA (small update), and flash DFE again right after it, before restarting. The OTA doesn't install on a phone with DFE. The full package turns encryption back on, and without DFE the phone may not start with your data."
       ]
     },
     {
