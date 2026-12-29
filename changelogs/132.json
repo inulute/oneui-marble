@@ -45,7 +45,7 @@
         "Fixed: photos could be blurred because the camera focused on the wrong place. The shutter now waits for focus, and the camera checks the picture and focuses again if needed, with or without a tap.",
         "Improved: night photos are brighter and have less noise.",
         "Improved: less grain in low light photos from the main camera.",
-        "Improved: more natural colours in good light (Photo mode, main camera, Leica Vibrant, Original filter).",
+        "Improved: photo colours are tuned to look closer to the Xiaomi 17, with brighter shadows and less purple noise in low light (Photo mode, main camera, Leica Vibrant, Original filter).",
         "Changed: other apps now see only the main and front cameras, so switching to the front camera takes one tap instead of two. Ultra-wide and macro still work in the camera app."
       ]
     },
