@@ -82,7 +82,6 @@
     }
   ],
   "knownIssues": [
-    "Rarely, the camera hangs when you open it. It recovers by itself after about 20 seconds; close the camera app and open it again.",
     "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
   ],
   "notes": "Version 1.3.2 replaces 1.3.1 and includes all of its changes. You can update directly from 1.3.0 or 1.3.1."
