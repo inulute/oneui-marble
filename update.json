@@ -2,48 +2,6 @@
   "schema": 1,
   "builds": [
     {
-      "versionCode": 140,
-      "version": "1.4.0",
-      "channel": "stable",
-      "date": "2026-12-30",
-      "securityPatch": "2026-12-05",
-      "file": "OneUI9_marble_v1.4.0_20261230_inulute.zip",
-      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_v1.4.0_20261230_inulute.zip",
-      "size": 6242918453,
-      "sha256": "cbf44142fa1e95337d2bedaa61682fd6c7ebd30d30bf0a2b433d7a5d235aab29",
-      "wipeIfOlderThan": 0,
-      "highlights": [
-        "⚠ DFE users: use the full package, not the OTA, then flash DFE again before restarting",
-        "December 2026 Samsung security patch",
-        "Fixed: random freezes and restarts on 1.3.1 and 1.3.2",
-        "Fixed: carrier video calls and the missing VoNR switch",
-        "Fixed: Dolby settings that had no effect",
-        "Fixed: thin, quiet phone speaker with Dolby on",
-        "Fixed: the camera shutter stopped responding for 1-2 seconds after a photo",
-        "Choose a fixed 60, 90 or 120 Hz refresh rate",
-        "Work profiles can be set up again",
-        "Less battery drain when the phone is idle",
-        "The full package is about a third smaller"
-      ],
-      "changelog": "changelogs/140.json",
-      "deltas": [
-        {
-          "fromVersionCode": 130,
-          "file": "OneUI9_marble_ota_v1.3.0_to_v1.4.0_20261230_inulute.zip",
-          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_ota_v1.3.0_to_v1.4.0_20261230_inulute.zip",
-          "size": 129389575,
-          "sha256": "c15a45e78f02c7dc2d20ab6b9323b5e587e4d0bc6bab2f68912197ecf724d51a"
-        },
-        {
-          "fromVersionCode": 132,
-          "file": "OneUI9_marble_ota_v1.3.2_to_v1.4.0_20261230_inulute.zip",
-          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_ota_v1.3.2_to_v1.4.0_20261230_inulute.zip",
-          "size": 117732121,
-          "sha256": "7d645c64acbcf214c5ebf6d8e3b81908bf271b67c3e6a23cdc02ae3869178fd8"
-        }
-      ]
-    },
-    {
       "versionCode": 132,
       "version": "1.3.2",
       "channel": "stable",
