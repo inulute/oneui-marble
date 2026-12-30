@@ -2,6 +2,56 @@
   "schema": 1,
   "builds": [
     {
+      "versionCode": 141,
+      "version": "1.4.0",
+      "channel": "stable",
+      "date": "2026-12-30",
+      "securityPatch": "2026-12-05",
+      "file": "OneUI9_marble_v1.4.0_20261230r2_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_v1.4.0_20261230r2_inulute.zip",
+      "size": 6242865213,
+      "sha256": "f3d4af75870e6b2ddd126670590a87d157c28ea3e3a4d3d55ed73bca650ed47f",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "⚠ DFE users: use the full package, not the OTA, then flash DFE again before restarting",
+        "December 2026 Samsung security patch",
+        "Fixed: random freezes and restarts on 1.3.1 and 1.3.2",
+        "Fixed: carrier video calls and the missing VoNR switch",
+        "Fixed: Dolby settings that had no effect",
+        "Fixed: thin, quiet phone speaker with Dolby on",
+        "Fixed: the camera shutter stopped responding for 1-2 seconds after a photo",
+        "Choose a fixed 60, 90 or 120 Hz refresh rate",
+        "Choose a mock location app without Developer options",
+        "Work profiles can be set up again",
+        "Less battery drain when the phone is idle",
+        "The full package is about a third smaller"
+      ],
+      "changelog": "changelogs/141.json",
+      "deltas": [
+        {
+          "fromVersionCode": 130,
+          "file": "OneUI9_marble_ota_v1.3.0_to_v1.4.0_20261230r2_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_ota_v1.3.0_to_v1.4.0_20261230r2_inulute.zip",
+          "size": 134034436,
+          "sha256": "ff70b1203d2ae4e4c7d304042a11469ce40771dc6f8f9e4cfc82322de6a7e297"
+        },
+        {
+          "fromVersionCode": 132,
+          "file": "OneUI9_marble_ota_v1.3.2_to_v1.4.0_20261230r2_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_ota_v1.3.2_to_v1.4.0_20261230r2_inulute.zip",
+          "size": 122372890,
+          "sha256": "6062ea4621ec0d98b8137da8106972c885eb7beff36c624a5402053d0b4970aa"
+        },
+        {
+          "fromVersionCode": 140,
+          "file": "OneUI9_marble_ota_v1.4.0_to_v1.4.0_20261230r2_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2026-12-30/OneUI9_marble_ota_v1.4.0_to_v1.4.0_20261230r2_inulute.zip",
+          "size": 18551551,
+          "sha256": "0c914c9d17763ad59314344cf64bcf1e3bdc7843555ed209486e3508f11a9847"
+        }
+      ]
+    },
+    {
       "versionCode": 132,
       "version": "1.3.2",
       "channel": "stable",
