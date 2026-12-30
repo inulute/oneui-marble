@@ -1,0 +1,65 @@
+{
+  "version": "1.4.0",
+  "date": "2026-12-30",
+  "highlights": [
+    "⚠ DFE users: use the full package, not the OTA, then flash DFE again before restarting",
+    "December 2026 Samsung security patch",
+    "Fixed: random freezes and restarts on 1.3.1 and 1.3.2",
+    "Fixed: carrier video calls and the missing VoNR switch",
+    "Fixed: Dolby settings that had no effect",
+    "Fixed: thin, quiet phone speaker with Dolby on",
+    "Fixed: the camera shutter stopped responding for 1-2 seconds after a photo",
+    "Choose a fixed 60, 90 or 120 Hz refresh rate",
+    "Work profiles can be set up again",
+    "Less battery drain when the phone is idle",
+    "The full package is about a third smaller"
+  ],
+  "sections": [
+    {
+      "title": "⚠ Warning",
+      "items": [
+        "DFE users: use the full package, not the OTA (small update), and flash DFE again right after it, before restarting. The OTA has not been tested on phones with DFE yet. The full package turns encryption back on, and without DFE the phone may not start with your data.",
+        "Going back to an older version after this update needs Format data, because the encryption keys move to the December security patch. Make a backup first."
+      ]
+    },
+    {
+      "title": "Security and battery",
+      "items": [
+        "Samsung security patch of December 2026 (S911BXXSAGZL3).",
+        "Less idle battery drain: the Contacts app kept looking for the SIM phone book every 5 seconds for several minutes, again and again."
+      ]
+    },
+    {
+      "title": "Fixed",
+      "items": [
+        "The phone could freeze and then restart by itself, or stay stuck until you held the power button. A blocked Samsung performance service made the whole system wait (1.3.1 and 1.3.2).",
+        "Carrier video calls stayed on \"preparing\" and went back to a voice call after 30 seconds (1.3.1 and 1.3.2).",
+        "The VoNR switch was missing from the mobile network settings, and some region settings were not loaded (1.3.1 and 1.3.2).",
+        "Lag when a second SIM was added: the phone kept loading the carrier settings again, thousands of times (1.3.1 and 1.3.2).",
+        "Dolby could be switched on without changing the sound: the profile, equalizer and bass settings never reached the audio chip.",
+        "Dolby made the phone speaker thin and quieter, because it used the landscape tuning while the phone was upright. It now uses Xiaomi's upright tuning.",
+        "Camera: after a photo, the shutter could stop responding for 1-2 seconds and taps were lost. The next photo now waits half a second at most for focus.",
+        "Work profile: setup failed with \"Can't set up device\" or \"Can't add work profile\". Tested with Shelter; company apps such as Intune can still refuse a phone with an unlocked bootloader.",
+        "Game Booster could show 0 for FPS, CPU and GPU on some phones.",
+        "KernelSU-Next: the app crashed when you installed a module from its own list.",
+        "Apps restored with a backup app, such as Swift Backup, now open without a restart of the phone first."
+      ]
+    },
+    {
+      "title": "New",
+      "items": [
+        "Settings, Display, Motion smoothness: \"Manual\" keeps the screen at 60, 90 or 120 Hz."
+      ]
+    },
+    {
+      "title": "Package",
+      "items": [
+        "The full package is much smaller (about 5.8 GB instead of 8.5 GB). Installing it takes a little longer to unpack."
+      ]
+    }
+  ],
+  "knownIssues": [
+    "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+  ],
+  "notes": "Small updates are available from 1.3.0 and 1.3.2. On 1.3.1, use the full package; your apps and data stay."
+}
