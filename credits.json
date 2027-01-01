@@ -31,13 +31,13 @@
       "role": "One UI 9, from the Galaxy S23 (SM-S911B) firmware; Samsung Clock (Galaxy Store build)"
     },
     {
-      "name": "Evolution X",
+      "name": "Synkaeon",
       "role": "Vendor, firmware, and Qualcomm's IMS package for marble (VoLTE/video-call integration and fixes by inulute)",
-      "url": "https://evolution-x.org"
+      "url": "https://www.synkaeon.com/"
     },
     {
       "name": "LineageOS",
-      "role": "marble device tree: touch and sensors",
+      "role": "marble device tree: touch and sensors; system library that fixes a freeze with web pages inside apps",
       "url": "https://lineageos.org"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "name": "Hafidz",
-      "role": "[Re]Shinomiya kernel (Linux 5.10)"
+      "role": "[Re]Shinomiya kernel (Linux 6.6)"
     },
     {
       "name": "KernelSU-Next",
@@ -75,7 +75,7 @@
     },
     {
       "name": "Adithya R (adithya2306) & Abhay Singh Gill (HELLBOY017)",
-      "role": "Paranoid Android hardware_dolby (DolbyManager): OneUIMarbleDolby follows their session-0 DAP AudioEffect approach",
+      "role": "Dolby app (Paranoid Android hardware_dolby / DolbyManager), from the Synkaeon build. Speaker tuning and fixes for this port by inulute",
       "url": "https://github.com/Evolution-X-Devices/hardware_dolby"
     },
     {

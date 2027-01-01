@@ -2,6 +2,39 @@
   "schema": 1,
   "builds": [
     {
+      "versionCode": 150,
+      "version": "1.5.0",
+      "channel": "stable",
+      "date": "2027-01-02",
+      "securityPatch": "2026-12-05",
+      "file": "OneUI9_marble_v1.5.0_20270102_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_v1.5.0_20270102_inulute.zip",
+      "size": 6340006056,
+      "sha256": "95d439015b57273c4c6e1c5f034c8bf5b07c47e9a2bca4689dc37737690a0e47",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "⚠ Update your recovery first, also for the small update from 1.4.0",
+        "Linux 6.6 kernel and a newer vendor",
+        "New OneSpace design, also in Settings search",
+        "Faster games, and a speed choice for each app",
+        "New Dolby app, speaker tuned with the Xiaomi 17 as the reference",
+        "Fixed: Bluetooth sound and video drifting apart",
+        "Fixed: freezes and restarts caused by web pages inside apps",
+        "\"Hey Google\" with the screen off",
+        "Steadier 4K 60 fps video"
+      ],
+      "changelog": "changelogs/150.json",
+      "deltas": [
+        {
+          "fromVersionCode": 141,
+          "file": "OneUI9_marble_ota_v1.4.0_to_v1.5.0_20270102_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_ota_v1.4.0_to_v1.5.0_20270102_inulute.zip",
+          "size": 377822167,
+          "sha256": "de19a118c4de6fa82a60e4fe0740078c5ce7eeabd21a2e7651d49221aac6778b"
+        }
+      ]
+    },
+    {
       "versionCode": 141,
       "version": "1.4.0",
       "channel": "stable",
