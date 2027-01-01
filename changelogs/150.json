@@ -2,7 +2,7 @@
   "version": "1.5.0",
   "date": "2027-01-02",
   "highlights": [
-    "⚠ Update your recovery first, also for the small update from 1.4.0",
+    "⚠ Use the recommended recovery",
     "Linux 6.6 kernel and a newer vendor",
     "New OneSpace design, also in Settings search",
     "Faster games, and a speed choice for each app",
@@ -16,7 +16,7 @@
     {
       "title": "⚠ Warning",
       "items": [
-        "Update your recovery first, for the full package and for the small update. Use the OrangeFox build for 5.10 and 6.6 that is linked on the download page.",
+        "Use the recommended recovery.",
         "DFE users: use the full package, not the small update, and flash DFE again right after it, before restarting. The full package turns encryption back on, and without DFE the phone may not start with your data.",
         "The small update is only for 1.4.0. It writes the new kernel at the very end: do not switch off the phone during that step. If it stops before that, flash the same zip again and it continues.",
         "Going back to 1.4.0 is not a normal flash, because the kernel changes. Make a backup before you update."
