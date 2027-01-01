@@ -17,8 +17,7 @@
       "title": "⚠ Warning",
       "items": [
         "Use the recommended recovery.",
-        "DFE users: use the full package, not the small update, and flash DFE again right after it, before restarting. The full package turns encryption back on, and without DFE the phone may not start with your data.",
-        "The small update is only for 1.4.0. It writes the new kernel at the very end: do not switch off the phone during that step. If it stops before that, flash the same zip again and it continues.",
+        "DFE users: flash DFE again right after the full package, before restarting. The full package turns encryption back on, and without DFE the phone may not start with your data.",
         "Going back to 1.4.0 is not a normal flash, because the kernel changes. Make a backup before you update."
       ]
     },

@@ -23,16 +23,7 @@
         "\"Hey Google\" with the screen off",
         "Steadier 4K 60 fps video"
       ],
-      "changelog": "changelogs/150.json",
-      "deltas": [
-        {
-          "fromVersionCode": 141,
-          "file": "OneUI9_marble_ota_v1.4.0_to_v1.5.0_20270102_inulute.zip",
-          "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_ota_v1.4.0_to_v1.5.0_20270102_inulute.zip",
-          "size": 377822167,
-          "sha256": "de19a118c4de6fa82a60e4fe0740078c5ce7eeabd21a2e7651d49221aac6778b"
-        }
-      ]
+      "changelog": "changelogs/150.json"
     },
     {
       "versionCode": 141,
