@@ -38,7 +38,7 @@
         "Bluetooth: the lowest volume steps are quieter.",
         "Dolby starts again by itself when the sound moves between the speaker and headphones.",
         "Only one Dolby tile in the quick settings.",
-        "KernelSU-Next manager 3.5.0. The older preinstalled manager is replaced by itself.",
+        "KernelSU-Next manager 3.5.0.",
         "New installs get BreZygisk instead of NeoZygisk. If you already have NeoZygisk, it stays."
       ]
     },
