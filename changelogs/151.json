@@ -45,7 +45,6 @@
     {
       "title": "Known issues",
       "items": [
-        "An app that records with the normal microphone during a call can still send an echo.",
         "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
       ]
     }
