@@ -1,0 +1,53 @@
+{
+  "version": "1.5.1",
+  "date": "2027-01-02",
+  "highlights": [
+    "⚠ Use the recommended recovery",
+    "Fixed: the other person heard an echo in app calls",
+    "Fixed: app calls were silent at a high call volume",
+    "Fixed: the Always On Display could be too dim",
+    "Fixed: the Dolby Atmos screen of Samsung crashed",
+    "Finer low volume steps on Bluetooth",
+    "The camera shortcut stays on the lock screen after a theme change"
+  ],
+  "sections": [
+    {
+      "title": "⚠ Warning",
+      "items": [
+        "Use the recommended recovery.",
+        "DFE users: use the full package, not the small update, and flash DFE again right after it, before restarting. The full package turns encryption back on, and without DFE the phone may not start with your data.",
+        "From 1.4.0, the small update writes the new kernel at the very end: do not switch off the phone during that step. If it stops before that, flash the same zip again and it continues.",
+        "On the first 1.4.0 build, use the full package. Software update offers the right one for your phone.",
+        "If you installed the call fix module on 1.5.0, remove it in KernelSU-Next and restart. It is built in now."
+      ]
+    },
+    {
+      "title": "Fixed",
+      "items": [
+        "App calls (WhatsApp, Discord, Messenger and similar): the other person heard an echo of their own voice, on the speaker and on the earpiece.",
+        "App calls were silent when the call volume was close to the maximum.",
+        "The Always On Display could be too dim.",
+        "Samsung's Dolby Atmos screen crashed when you opened it from Settings search or from its tile.",
+        "The camera shortcut disappeared from the lock screen after a theme change.",
+        "Software update could keep old download details and say that the download is damaged."
+      ]
+    },
+    {
+      "title": "Changed",
+      "items": [
+        "Bluetooth: the lowest volume steps are quieter.",
+        "Dolby starts again by itself when the sound moves between the speaker and headphones.",
+        "Only one Dolby tile in the quick settings.",
+        "KernelSU-Next manager 3.5.0. The older preinstalled manager is replaced by itself.",
+        "New installs get BreZygisk instead of NeoZygisk. If you already have NeoZygisk, it stays."
+      ]
+    },
+    {
+      "title": "Known issues",
+      "items": [
+        "An app that records with the normal microphone during a call can still send an echo.",
+        "Samsung Wallet, Samsung Pay and Knox enrolment do not work on this phone."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,44 @@
   "schema": 1,
   "builds": [
     {
+      "versionCode": 151,
+      "version": "1.5.1",
+      "channel": "stable",
+      "date": "2027-01-02",
+      "securityPatch": "2026-12-05",
+      "file": "OneUI9_marble_v1.5.1_20270102_inulute.zip",
+      "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_v1.5.1_20270102_inulute.zip",
+      "size": 6338318501,
+      "sha256": "b5c02e22ac8d4ddf1aece879fb5d6523526864f9f60ceae5736c21ab0a075d8f",
+      "wipeIfOlderThan": 0,
+      "highlights": [
+        "⚠ Use the recommended recovery",
+        "Fixed: the other person heard an echo in app calls",
+        "Fixed: app calls were silent at a high call volume",
+        "Fixed: the Always On Display could be too dim",
+        "Fixed: the Dolby Atmos screen of Samsung crashed",
+        "Finer low volume steps on Bluetooth",
+        "The camera shortcut stays on the lock screen after a theme change"
+      ],
+      "changelog": "changelogs/151.json",
+      "deltas": [
+        {
+          "fromVersionCode": 150,
+          "file": "OneUI9_marble_ota_v1.5.0_to_v1.5.1_20270102_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_ota_v1.5.0_to_v1.5.1_20270102_inulute.zip",
+          "size": 31303322,
+          "sha256": "b280a1458202b932b8451e4dfabdff1db883b172dbfe1c050417ddb559712fd5"
+        },
+        {
+          "fromVersionCode": 141,
+          "file": "OneUI9_marble_ota_v1.4.0_to_v1.5.1_20270102_inulute.zip",
+          "url": "https://oneui-marble-dl.inulute.workers.dev/2027-01-02/OneUI9_marble_ota_v1.4.0_to_v1.5.1_20270102_inulute.zip",
+          "size": 380308324,
+          "sha256": "2022553fcb20e382de4a954f9619149fcba9e4b82901b539eb551bdcdf834cfa"
+        }
+      ]
+    },
+    {
       "versionCode": 150,
       "version": "1.5.0",
       "channel": "stable",
